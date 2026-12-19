@@ -1,1 +1,1 @@
-# yuva-pythin-internship
+# yuva-python-internship
